@@ -43,9 +43,9 @@
 
 ## AI
 
-* [ProxmoxMCP-Plus](https://github.com/RekklesNA/ProxmoxMCP-Plus) ⭐ 677 | 🐛 4 | 🌐 Python | 📅 2026-11-29 - MCP and OpenAPI integration to safely control Proxmox VE VMs, LXCs, backups, and snapshots from LLMs and AI agents.
+* [ProxmoxMCP-Plus](https://github.com/RekklesNA/ProxmoxMCP-Plus) ⭐ 682 | 🐛 2 | 🌐 Python | 📅 2026-12-02 - MCP and OpenAPI integration to safely control Proxmox VE VMs, LXCs, backups, and snapshots from LLMs and AI agents.
 * [ProxmoxMCP](https://github.com/canvrno/proxmoxmcp) ⭐ 299 | 🐛 17 | 🌐 Python | 📅 2025-02-19 - Python-based MCP server for interacting with Proxmox hypervisors, providing a clean interface for managing nodes, VMs, and containers.
-* [Proximo](https://github.com/john-broadway/proximo) ⭐ 97 | 🐛 2 | 🌐 Python | 📅 2026-11-29 - MCP server for Proxmox VE, Backup Server, Mail Gateway, and Datacenter Manager with audited trust core (plan, prove, undo, diagnose). MCP + A2A.
+* [Proximo](https://github.com/john-broadway/proximo) ⭐ 98 | 🐛 3 | 🌐 Python | 📅 2026-11-29 - MCP server for Proxmox VE, Backup Server, Mail Gateway, and Datacenter Manager with audited trust core (plan, prove, undo, diagnose). MCP + A2A.
 * [mcp-proxmox](https://github.com/antonio-mello-ai/mcp-proxmox) ⭐ 19 | 🐛 6 | 🌐 Python | 📅 2026-11-12 - MCP server for managing Proxmox VE clusters through AI assistants.
 
 ## API
@@ -69,16 +69,16 @@
 ## Autoscaling
 
 * [Proxmox VM Autoscale](https://github.com/fabriziosalmi/proxmox-vm-autoscale) ⭐ 310 | 🐛 1 | 🌐 Python | 📅 2026-11-24 - Service that dynamically adjusts your Proxmox virtual machine (VM) resources (CPU cores, RAM) based on real-time metrics and user-defined thresholds.
-* [LXC AutoScale](https://github.com/fabriziosalmi/proxmox-lxc-autoscale) ⭐ 264 | 🐛 15 | 🌐 Python | 📅 2026-11-24 - Resource management daemon specifically designed for Proxmox environments. It automatically adjusts CPU and memory allocations with no downtime and can clone LXC containers based on real-time usage metrics and predefined thresholds.
+* [LXC AutoScale](https://github.com/fabriziosalmi/proxmox-lxc-autoscale) ⭐ 264 | 🐛 15 | 🌐 Python | 📅 2026-12-01 - Resource management daemon specifically designed for Proxmox environments. It automatically adjusts CPU and memory allocations with no downtime and can clone LXC containers based on real-time usage metrics and predefined thresholds.
 
 ## Backup Tools
 
-* [proxmox-backup](https://github.com/tis24dev/proxmox-backup) ⭐ 585 | 🐛 2 | 🌐 Go | 📅 2026-11-30 - Backup tool for Proxmox PBS & PVE System Files with advanced features and notifications.
+* [proxmox-backup](https://github.com/tis24dev/proxmox-backup) ⭐ 585 | 🐛 3 | 🌐 Go | 📅 2026-12-01 - Backup tool for Proxmox PBS & PVE System Files with advanced features and notifications.
 * [cv4pve-autosnap](https://github.com/Corsinvest/cv4pve-autosnap) ⭐ 570 | 🐛 4 | 🌐 C# | 📅 2026-11-14 - Automatic snapshots for VMs and containers with retention policies, via the Proxmox API.
-* [Salvanza](https://github.com/Salvanza/salvanza_client) ⭐ 500 | 🐛 6 | 🌐 Go | 📅 2026-11-30 - Open-source backup client for Proxmox Backup Server. Folder and whole-machine backups on Windows and Linux (amd64 and arm64), with a desktop app, background service and command line. Restore, Undelete, Roll back, encryption, deduplication and P2V.
+* [Salvanza](https://github.com/Salvanza/salvanza_client) ⭐ 504 | 🐛 6 | 🌐 Go | 📅 2026-12-01 - Open-source backup client for Proxmox Backup Server. Folder and whole-machine backups on Windows and Linux (amd64 and arm64), with a desktop app, background service and command line. Restore, Undelete, Roll back, encryption, deduplication and P2V.
 * [Joulenap](https://github.com/Joulenap/joulenap) ⭐ 142 | 🐛 4 | 🌐 Python | 📅 2026-11-19 - Web UI and scheduler for backups to a Proxmox Backup Server that stays powered off: wakes it, runs the backups, prunes, garbage-collects and shuts it down. Any number of PVE hosts and PBS, PBS to PBS sync, notifications.
 * [pve-flr-portal](https://github.com/treycentric/pve-flr-portal) ⭐ 86 | 🐛 28 | 🌐 Python | 📅 2026-11-30 - File Level Restore Portal for Proxmox Backup Server.
-* [BackupZit](https://github.com/Max-Zit/backupzit) ⭐ 34 | 🐛 8 | 🌐 HTML | 📅 2026-11-30 - Free open-source self-hosted backup software: Windows & Linux servers and PCs, Proxmox VE, VMware ESXi and Hyper-V VMs, SQL Server, PostgreSQL, MySQL, NAS and Microsoft 365.
+* [BackupZit](https://github.com/Max-Zit/backupzit) ⭐ 35 | 🐛 11 | 🌐 HTML | 📅 2026-12-02 - Free open-source self-hosted backup software: Windows & Linux servers and PCs, Proxmox VE, VMware ESXi and Hyper-V VMs, SQL Server, PostgreSQL, MySQL, NAS and Microsoft 365.
 * [FallBCK](https://github.com/OSShield/fallbck) ⭐ 30 | 🐛 2 | 🌐 Go | 📅 2026-11-30 - Application-aware backups for filesystems, databases, Kubernetes, Proxmox VE and Docker hosts, and Microsoft 365, straight into Proxmox Backup Server.
 * [ProxSnap](https://github.com/gyptazy/ProxSnap) ⭐ 23 | 🐛 0 | 🌐 Rust | 📅 2026-01-22 - Lightweight CLI tool for auditing and cleaning up snapshots across Proxmox VE clusters.
 * [PBP - Proxmox Backup Proofing](https://github.com/Breadth-Security/Proxmox-Backup-Proofing) ⭐ 10 | 🐛 0 | 🌐 Go | 📅 2026-11-19 - Automated restore testing for Proxmox VE and Proxmox Backup Server: restores, boots and checks each guest's newest backup.
@@ -104,15 +104,15 @@
 
 ## CLI & Community Tools
 
-* [Proxmox VE Helper-Scripts](https://github.com/community-scripts/ProxmoxVE) ⭐ 30,217 | 🐛 14 | 🌐 Shell | 📅 2026-11-30 - Community-driven initiative that simplifies the setup of Proxmox Virtual Environment (VE).
-* [ProxMenux](https://github.com/MacRimi/ProxMenux) ⭐ 3,367 | 🐛 39 | 🌐 Python | 📅 2026-11-30 - Management tool for Proxmox VE that simplifies system administration through an interactive menu.
-* [PVE-mods](https://github.com/Meliox/PVE-mods) ⭐ 2,035 | 🐛 15 | 🌐 Shell | 📅 2026-11-30 - Small collection of scripts and mods for Proxmox Virtual Environment (PVE).
+* [Proxmox VE Helper-Scripts](https://github.com/community-scripts/ProxmoxVE) ⭐ 30,232 | 🐛 13 | 🌐 Shell | 📅 2026-12-02 - Community-driven initiative that simplifies the setup of Proxmox Virtual Environment (VE).
+* [ProxMenux](https://github.com/MacRimi/ProxMenux) ⭐ 3,368 | 🐛 36 | 🌐 Python | 📅 2026-12-02 - Management tool for Proxmox VE that simplifies system administration through an interactive menu.
+* [PVE-mods](https://github.com/Meliox/PVE-mods) ⭐ 2,037 | 🐛 16 | 🌐 Shell | 📅 2026-12-02 - Small collection of scripts and mods for Proxmox Virtual Environment (PVE).
 * [Proxmox-Enhanced-Configuration-Utility (PECU)](https://github.com/Danilop95/Proxmox-Enhanced-Configuration-Utility) ⭐ 989 | 🐛 10 | 🌐 Shell | 📅 2026-05-17 - Versatile Bash script to simplify and optimize configuration and management of Proxmox VE systems.
 * [pvetui](https://github.com/devnullvoid/pvetui) ⭐ 770 | 🐛 6 | 🌐 Go | 📅 2026-11-30 - Terminal User Interface for Proxmox Virtual Environment.
-* [ProxMorph](https://github.com/IT-BAER/proxmorph) ⭐ 650 | 🐛 1 | 🌐 CSS | 📅 2026-11-16 - CSS themes for Proxmox VE, PBS, and PDM - integrates with the native Color Theme selector.
-* [PVE Scripts Local](https://github.com/community-scripts/ProxmoxVE-Local) ⭐ 397 | 🐛 13 | 🌐 TypeScript | 📅 2026-10-05 - Local web UI to browse and run Proxmox VE Helper-Scripts without curl-to-bash from the site.
+* [ProxMorph](https://github.com/IT-BAER/proxmorph) ⭐ 653 | 🐛 1 | 🌐 CSS | 📅 2026-11-16 - CSS themes for Proxmox VE, PBS, and PDM - integrates with the native Color Theme selector.
+* [PVE Scripts Local](https://github.com/community-scripts/ProxmoxVE-Local) ⭐ 398 | 🐛 14 | 🌐 TypeScript | 📅 2026-10-05 - Local web UI to browse and run Proxmox VE Helper-Scripts without curl-to-bash from the site.
 * [dockur/proxmox](https://github.com/dockur/proxmox) ⭐ 343 | 🐛 5 | 🌐 Shell | 📅 2026-11-26 - Full Proxmox VE node running inside a Docker container, for labs and CI.
-* [Proxhawk-tui](https://github.com/Mrdindon/proxhawk-tui) ⭐ 151 | 🐛 0 | 🌐 Shell | 📅 2026-10-13 - A text console for Proxmox VE.
+* [Proxhawk-tui](https://github.com/Mrdindon/proxhawk-tui) ⭐ 152 | 🐛 0 | 🌐 Shell | 📅 2026-10-13 - A text console for Proxmox VE.
 * [Proxmox Manager](https://github.com/TimInTech/proxmox-manager) ⭐ 98 | 🐛 1 | 🌐 Shell | 📅 2026-11-30 - Single-file Bash tool for managing Proxmox VMs and containers.
 * [cv4pve-cli](https://github.com/Corsinvest/cv4pve-cli) ⭐ 88 | 🐛 1 | 🌐 C# | 📅 2026-11-14 - kubectl-style remote CLI for Proxmox VE with multi-cluster contexts and shell completion.
 * [LWS - Linux Web Services CLI](https://github.com/fabriziosalmi/lws) ⭐ 75 | 🐛 2 | 🌐 Python | 📅 2026-11-29 - Unified command line interface for Proxmox, LXC and Docker.
@@ -159,26 +159,26 @@
 
 ## Guest Automation
 
-* [OpenCore-ISO - OpenCore for Proxmox VE / QEMU](https://github.com/LongQT-sea/OpenCore-ISO) ⭐ 894 | 🐛 2 | 🌐 C | 📅 2026-08-18 - OpenCore ISO image for running macOS virtual machines on Proxmox VE and QEMU/KVM. No legacy configurations, no OVMF patches, no kernel patches, true vanilla macOS.
-* [pve-microvm](https://github.com/rcarmo/pve-microvm) ⭐ 460 | 🐛 1 | 🌐 Shell | 📅 2026-11-23 - Firecracker-like microVMs for Proxmox VE — KVM isolation, under 200ms boot.
-* [osx-proxmox](https://github.com/lucid-fabrics/osx-proxmox-next) ⭐ 321 | 🐛 2 | 🌐 Python | 📅 2026-11-29 - One-command macOS VM automation for Proxmox 9 with TUI wizard, recovery image auto-download, and AMD/Intel CPU support for Sonoma, Sequoia, and Tahoe.
+* [OpenCore-ISO - OpenCore for Proxmox VE / QEMU](https://github.com/LongQT-sea/OpenCore-ISO) ⭐ 896 | 🐛 2 | 🌐 C | 📅 2026-08-18 - OpenCore ISO image for running macOS virtual machines on Proxmox VE and QEMU/KVM. No legacy configurations, no OVMF patches, no kernel patches, true vanilla macOS.
+* [pve-microvm](https://github.com/rcarmo/pve-microvm) ⭐ 460 | 🐛 1 | 🌐 Shell | 📅 2026-12-02 - Firecracker-like microVMs for Proxmox VE — KVM isolation, under 200ms boot.
+* [osx-proxmox](https://github.com/lucid-fabrics/osx-proxmox-next) ⭐ 323 | 🐛 1 | 🌐 Python | 📅 2026-12-02 - One-command macOS VM automation for Proxmox 9 with TUI wizard, recovery image auto-download, and AMD/Intel CPU support for Sonoma, Sequoia, and Tahoe.
 * [valheim-proxmox](https://github.com/PawelSzymanski89/valheim-proxmox) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - One-command Valheim dedicated server LXC with a web panel for players, bans, worlds, backups and mods
 * [proxmox-guestos-customization](https://github.com/RobertLukan/proxmox-guestos-customization) ⭐ 3 | 🐛 10 | 🌐 Python | 📅 2026-11-15 - Community Sysprep sidecar to clone and customize Windows templates on Proxmox VE (hostname, network, AD/workgroup) via the QEMU guest agent.
 * [Open Image Cloud](https://openimages.cloud) - Signed, boot-tested qcow2 cloud images for Proxmox VE templates, kept up to date on the node by oic-sync.
 
 ## Infrastructure as Code
 
-* [Terraform Provider for Proxmox](https://github.com/bpg/terraform-provider-proxmox) ⭐ 2,332 | 🐛 83 | 🌐 Go | 📅 2026-11-30 - Terraform provider which adds support for Proxmox solutions.
+* [Terraform Provider for Proxmox](https://github.com/bpg/terraform-provider-proxmox) ⭐ 2,336 | 🐛 81 | 🌐 Go | 📅 2026-12-02 - Terraform provider which adds support for Proxmox solutions.
 * [Ansible Role - Proxmox](https://github.com/lae/ansible-role-proxmox) ⭐ 698 | 🐛 22 | 🌐 Python | 📅 2026-07-13 - Ansible role for installing and configuring Proxmox VE clusters.
-* [Proxmox-GitOps](https://github.com/stevius10/Proxmox-GitOps) ⭐ 622 | 🐛 2 | 🌐 Ruby | 📅 2026-11-30 - Self-contained GitOps environment for provisioning and orchestrating Linux Containers (LXC) on Proxmox VE.
-* [Cluster API Provider for Proxmox VE (CAPMOX)](https://github.com/ionos-cloud/cluster-api-provider-proxmox) ⭐ 500 | 🐛 172 | 🌐 Go | 📅 2026-11-23 - Kubernetes-style declarative APIs for cluster creation, configuration, and management on Proxmox VE.
-* [proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) ⭐ 347 | 🐛 9 | 🌐 Go | 📅 2026-11-05 - Kubernetes cloud controller manager for Proxmox.
+* [Proxmox-GitOps](https://github.com/stevius10/Proxmox-GitOps) ⭐ 643 | 🐛 3 | 🌐 Ruby | 📅 2026-12-01 - Self-contained GitOps environment for provisioning and orchestrating Linux Containers (LXC) on Proxmox VE.
+* [Cluster API Provider for Proxmox VE (CAPMOX)](https://github.com/ionos-cloud/cluster-api-provider-proxmox) ⭐ 501 | 🐛 172 | 🌐 Go | 📅 2026-11-23 - Kubernetes-style declarative APIs for cluster creation, configuration, and management on Proxmox VE.
+* [proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) ⭐ 347 | 🐛 15 | 🌐 Go | 📅 2026-12-01 - Kubernetes cloud controller manager for Proxmox.
 * [Proxmox Kubernetes Engine (PKE)](https://github.com/Caprox-eu/Proxmox-Kubernetes-Engine) ⭐ 248 | 🐛 3 | 📅 2026-11-22 - Solution for automatically deploying and managing high available Kubernetes clusters directly on Proxmox VE environments.
-* [Pulumi Proxmox VE](https://github.com/muhlba91/pulumi-proxmoxve) ⭐ 231 | 🐛 26 | 🌐 Go | 📅 2026-11-30 - Pulumi provider for creating and managing Proxmox VE resources.
+* [Pulumi Proxmox VE](https://github.com/muhlba91/pulumi-proxmoxve) ⭐ 231 | 🐛 25 | 🌐 Go | 📅 2026-12-02 - Pulumi provider for creating and managing Proxmox VE resources.
 * [Hashicorp packer-plugin-proxmox](https://github.com/hashicorp/packer-plugin-proxmox) ⭐ 226 | 🐛 94 | 🌐 Go | 📅 2026-09-07 - Official HashiCorp Packer plugin for building Proxmox VM templates.
 * [Ansible Collection - community.proxmox](https://github.com/ansible-collections/community.proxmox) ⭐ 148 | 🐛 92 | 🌐 Python | 📅 2026-11-28 - Canonical Ansible collection for managing Proxmox VE clusters, VMs, and containers.
-* [Karpenter Provider for Proxmox](https://github.com/sergelogvinov/karpenter-provider-proxmox) ⭐ 139 | 🐛 8 | 🌐 Go | 📅 2026-11-17 - Karpenter provider for Proxmox.
-* [packer-plugin-proxmox](https://github.com/natrontech/packer-plugin-proxmox) ⭐ 8 | 🐛 0 | 🌐 Go | 📅 2026-09-28 - Packer plugin for Proxmox Builder.
+* [Karpenter Provider for Proxmox](https://github.com/sergelogvinov/karpenter-provider-proxmox) ⭐ 139 | 🐛 13 | 🌐 Go | 📅 2026-12-01 - Karpenter provider for Proxmox.
+* [packer-plugin-proxmox](https://github.com/natrontech/packer-plugin-proxmox) ⭐ 8 | 🐛 0 | 🌐 Go | 📅 2026-12-01 - Packer plugin for Proxmox Builder.
 * [OpenTofu Provider for Proxmox](https://search.opentofu.org/provider/bpg/proxmox/latest) - OpenTofu provider which adds support for Proxmox solutions
 
 ## Inventory
@@ -187,11 +187,11 @@
 * [netbox Enterprise Proxmox VE Integration](https://netboxlabs.com/docs/integrations/platform-integrations/proxmox-ve/) - Synchronization of Proxmox Virtual Environment (Proxmox VE) infrastructure into NetBox.
 * [netbox-proxbox](https://www.emersonfelipesp.com/netbox-proxbox) - Netbox Plugin for integration between Proxmox and Netbox.
 * [Proxmox Virtual Environment CMDB importer](https://www.versio.io/en/import-proxmox-cmdb-configuration-item.html) - Import, historize and process virtualized infrastructure configuration items into Versio.io.
-* [Netbox-SSOT](https://github.com/bl4ko/netbox-ssot) ⭐ 79 | 🐛 24 | 🌐 Go | 📅 2026-11-30 - Microservice that syncs objects from multiple sources (including Proxmox) into NetBox as automatic SSOT
+* [Netbox-SSOT](https://github.com/bl4ko/netbox-ssot) ⭐ 79 | 🐛 24 | 🌐 Go | 📅 2026-12-01 - Microservice that syncs objects from multiple sources (including Proxmox) into NetBox as automatic SSOT
 
 ## Management
 
-* [SkyLab](https://github.com/SkyLab-tw/SkyLab) ⭐ 56 | 🐛 1 | 🌐 Python | 📅 2026-11-28 - A self-hosted cloud for schools: students request VMs, teachers spin up whole classrooms, admins keep Proxmox VE under control.
+* [SkyLab](https://github.com/SkyLab-tw/SkyLab) ⭐ 56 | 🐛 2 | 🌐 Python | 📅 2026-12-01 - A self-hosted cloud for schools: students request VMs, teachers spin up whole classrooms, admins keep Proxmox VE under control.
 * [ferrum](https://github.com/anand34577/ferrum) ⭐ 15 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-13 - Fleet control for Proxmox VE — a single dashboard for every cluster and standalone node you run, with live inventory, dashboards, backups, HA , firewall, alerting, and more. ([docs](https://anand34577.github.io/ferrum/guide/index.html)).
 * [Proxion](https://github.com/C2Tech-sys/proxion) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - Open-source web console for managing Proxmox VE nodes, VMs and containers.
 * [Hosbah](https://github.com/fadymondy/hosbah) ⭐ 1 | 🐛 11 | 🌐 Go | 📅 2026-11-27 - Open-source (AGPL-3.0) server management and app hosting that can create VMs and LXC containers on Proxmox VE, install an agent on them and deploy apps with zero downtime.
@@ -208,8 +208,11 @@
 
 * [proxmove](https://github.com/ossobv/proxmove) ⭐ 294 | 🐛 17 | 🌐 Python | 📅 2026-04-21 - Migrate virtual machines between different Proxmox VE clusters with minimal downtime.
 * [ProxMigrate](https://github.com/AthenaNetworks/ProxMigrate) ⭐ 57 | 🐛 0 | 🌐 Go | 📅 2026-08-16 - Powerful, user-friendly command-line tool for migrating virtual machines between Proxmox VE servers.
+* [EnvMap](https://github.com/ammar-hassoun/envmap) ⭐ 4 | 🐛 6 | 🌐 Python | 📅 2026-11-30 - Open-source self-hosted DevOps control plane with a preview feature for moving VMs from VMware ESXi to Proxmox VE.
 * [Migrate to Proxmox VE](https://pve.proxmox.com/wiki/Migrate_to_Proxmox_VE) - Official guide for moving VMs to Proxmox VE, including the ESXi import wizard.
 * [MultiPortal Migrator](https://multiportal.io/vmware-to-proxmox-migration/) - Orchestrated VM Migration from VMware to Proxmox.
+* [NetApp Shift Toolkit](https://docs.netapp.com/us-en/netapp-solutions-virtualization/migration/shift-toolkit-overview.html) - Standalone product designed to simplify and accelerate VM migrations across hypervisors, such as VMware ESXi, Microsoft Hyper-V, Oracle Linux Virtualization Manager, Redhat OpenShift, Proxmox VE and others.
+* [V2K Migrate](https://v2kmigrate.com/) - Enterprise tool designed to migrate virtual machines from VMware to Apache CloudStack and Proxmox VE.
 
 ## Mobile Apps
 
@@ -231,11 +234,11 @@
 
 ## Monitoring
 
-* [Pulse](https://github.com/rcourtman/Pulse) ⭐ 7,256 | 🐛 103 | 🌐 Go | 📅 2026-11-30 - Real-time monitoring for Proxmox VE, Proxmox Mail Gateway, PBS, and Docker infrastructure with alerts and webhooks.
+* [Pulse](https://github.com/rcourtman/Pulse) ⭐ 7,269 | 🐛 107 | 🌐 Go | 📅 2026-12-02 - Real-time monitoring for Proxmox VE, Proxmox Mail Gateway, PBS, and Docker infrastructure with alerts and webhooks.
 * [Prometheus Proxmox VE Exporter](https://github.com/prometheus-pve/prometheus-pve-exporter) ⭐ 1,496 | 🐛 32 | 🌐 Python | 📅 2026-11-27 - Exporter that exposes information gathered from Proxmox VE nodes for use by the Prometheus monitoring system.
 * [PVE-UPS](https://github.com/ffind-dev/pve-ups) ⭐ 387 | 🐛 11 | 🌐 Python | 📅 2026-11-03 - GUI-based UPS shutdown appliance for Proxmox VE - a NUT alternative with a web wizard and no config files
 * [check\_pve](https://github.com/nbuchwitz/check_pve) ⭐ 137 | 🐛 11 | 🌐 Python | 📅 2026-11-11 - Icinga check command for Proxmox VE via API.
-* [pbs-exporter](https://github.com/natrontech/pbs-exporter) ⭐ 70 | 🐛 11 | 🌐 Go | 📅 2026-11-30 - Prometheus exporter for Proxmox Backup Server.
+* [pbs-exporter](https://github.com/natrontech/pbs-exporter) ⭐ 71 | 🐛 10 | 🌐 Go | 📅 2026-12-01 - Prometheus exporter for Proxmox Backup Server.
 * [CheckMK](https://checkmk.com/blog/proxmox-monitoring) - Proxmox Monitoring: How to Do it Efficiently with Checkmk.
 * [Datadog](https://docs.datadoghq.com/integrations/proxmox/) - Observability and security platform used to monitor applications, infrastructure, logs, networks, user experience, and cloud environments at any scale.
 * [Fivenines](https://fivenines.io/features/proxmox-monitoring) - Hosted monitoring for Proxmox VE clusters, nodes, VMs and LXC containers.
@@ -253,13 +256,13 @@
 ## Networking
 
 * [Netbird on Proxmox](https://docs.netbird.io/get-started/install/proxmox-ve) - NetBird is an Open Source Zero Trust Networking platform that allows you to create secure private networks.
-* [tailmox](https://github.com/willjasen/tailmox) ⭐ 235 | 🐛 4 | 🌐 Shell | 📅 2026-09-19 - Cluster Proxmox over tailscale - move virtual machines and containers across geographically distant nodes.
+* [tailmox](https://github.com/willjasen/tailmox) ⭐ 235 | 🐛 8 | 🌐 Shell | 📅 2026-12-02 - Cluster Proxmox over tailscale - move virtual machines and containers across geographically distant nodes.
 * [Tailscale](https://tailscale.com/docs/integrations/proxmox) - Tailscale is a WireGuard-based app that makes secure, private networks easy for teams of any scale.
 
 ## Proxmox VE
 
 * [PXvirt](https://github.com/jiangcuo/pxvirt) ⭐ 1,801 | 🐛 44 | 🌐 Shell | 📅 2026-11-10 - A fork of Proxmox VE for ARM and LoongArch architectures.
-* [Proxmox on NixOS](https://github.com/SaumonNet/proxmox-nixos) ⭐ 1,432 | 🐛 35 | 🌐 Nix | 📅 2026-11-30 - Unofficial port of the Proxmox Hypervisor on NixOS.
+* [Proxmox on NixOS](https://github.com/SaumonNet/proxmox-nixos) ⭐ 1,435 | 🐛 35 | 🌐 Nix | 📅 2026-11-30 - Unofficial port of the Proxmox Hypervisor on NixOS.
 * [Proxmox Virtual Environment](https://proxmox.com/en/products/proxmox-virtual-environment/overview) - Complete, open-source server management platform for enterprise virtualization. It tightly integrates the KVM hypervisor and Linux Containers (LXC), software-defined storage and networking functionality, on a single platform ([download](https://proxmox.com/en/downloads/proxmox-virtual-environment/iso), [docs](https://pve.proxmox.com/pve-docs/chapter-pve-installation.html), [forum](https://forum.proxmox.com/)).
 
 ## Reporting
@@ -269,28 +272,28 @@
 
 ## Smarthome
 
-* [Proxmox VE Custom Integration for Home Assistant](https://github.com/dougiteixeira/proxmoxve) ⭐ 1,001 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - This integration allows you to poll various data and controls from your Proxmox VE instance.
+* [Proxmox VE Custom Integration for Home Assistant](https://github.com/dougiteixeira/proxmoxve) ⭐ 1,004 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - This integration allows you to poll various data and controls from your Proxmox VE instance.
 * [Proxmox Extended Sensors (v4)](https://github.com/Javisen/proxmox_sensors) ⭐ 88 | 🐛 10 | 🌐 Python | 📅 2026-11-19 - Detailed monitoring & control system for Proxmox VE & PBS in Home Assistant.
 * [Proxmox Suits](https://github.com/Sundancer78/proxmox-suits) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-02-01 - Home Assistant integration for monitoring Proxmox VE and Proxmox Backup Server (PBS) with tasks, datastores, and IEC (GiB) sensors.
 
 ## Security
 
 * [Proxmox Hardening Guide](https://github.com/HomeSecExplorer/Proxmox-Hardening-Guide) ⭐ 593 | 🐛 1 | 📅 2026-02-09 - Security hardening guides for PVE and PBS, built on CIS Debian Benchmark with Proxmox specific best practices.
-* [hvpatch](https://github.com/prepaid-host/hvpatch) ⭐ 51 | 🐛 4 | 🌐 Rust | 📅 2026-11-30 - Kernel livepatching for Proxmox VE hosts: applies kernel security fixes without a reboot, with prebuilt signed patches.
+* [hvpatch](https://github.com/prepaid-host/hvpatch) ⭐ 52 | 🐛 5 | 🌐 Rust | 📅 2026-12-02 - Kernel livepatching for Proxmox VE hosts: applies kernel security fixes without a reboot, with prebuilt signed patches.
 * [proxmox-ftagent](https://github.com/Flowtriq/proxmox-ftagent) ⭐ 0 | 🐛 0 | 🌐 Shell | 📅 2026-06-29 - One-command LXC deployment of the Flowtriq DDoS detection agent on Proxmox VE, with automatic dependency and systemd service setup.
 * [Proxmox VE Security Advisories](https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/) - List of security advisories since 2024-01-01 for the Proxmox Virtual Environment.
 * [Proxmox VE Security Reporting](https://pve.proxmox.com/wiki/Security_Reporting) - How to report security issues to the Proxmox security team.
 
 ## Storage
 
-* [TrueNAS Proxmox VE Storage Plugin](https://github.com/truenas/truenas-proxmox-plugin) ⭐ 458 | 🐛 22 | 🌐 Perl | 📅 2026-11-24 - High-performance storage plugin for Proxmox VE that integrates TrueNAS SCALE via iSCSI, featuring live snapshots, ZFS integration, and cluster compatibility.
-* [ANAS](https://github.com/ccebelenski/anas) ⭐ 228 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-17 - The storage layer Proxmox VE doesn't have, inside the Proxmox web UI. ZFS and mixed-size Hybrid RAID pools, SMB/NFS shares, an iSCSI target, snapshots and schedules, replication, backup and restore to PBS — as native panels on the PVE node.
+* [TrueNAS Proxmox VE Storage Plugin](https://github.com/truenas/truenas-proxmox-plugin) ⭐ 460 | 🐛 22 | 🌐 Perl | 📅 2026-12-02 - High-performance storage plugin for Proxmox VE that integrates TrueNAS SCALE via iSCSI, featuring live snapshots, ZFS integration, and cluster compatibility.
+* [ANAS](https://github.com/ccebelenski/anas) ⭐ 229 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-17 - The storage layer Proxmox VE doesn't have, inside the Proxmox web UI. ZFS and mixed-size Hybrid RAID pools, SMB/NFS shares, an iSCSI target, snapshots and schedules, replication, backup and restore to PBS — as native panels on the PVE node.
 * [MeshXFS](https://github.com/sshoecraft/meshxfs) ⭐ 69 | 🐛 4 | 🌐 C | 📅 2026-10-29 - A POSIX clustered filesystem built on XFS. Mount the same shared block device read-write from multiple nodes.
-* [cetrafs](https://github.com/cetrafs/cetrafs) ⭐ 57 | 🐛 0 | 🌐 Shell | 📅 2026-11-30 - A clustered, shared-disk filesystem for Linux - a modern, open alternative to VMFS.
-* [Proxmox VE Plugin for Pure Storage as Multipath iSCSI Source](https://github.com/kolesa-team/pve-purestorage-plugin) ⭐ 44 | 🐛 15 | 🌐 Perl | 📅 2026-11-30 - Integration of Pure Storage arrays with Proxmox Virtual Environment (VE) using multipath iSCSI or Fibre Channel (FC).
+* [cetrafs](https://github.com/cetrafs/cetrafs) ⭐ 58 | 🐛 0 | 🌐 Shell | 📅 2026-11-30 - A clustered, shared-disk filesystem for Linux - a modern, open alternative to VMFS.
+* [Proxmox VE Plugin for Pure Storage as Multipath iSCSI Source](https://github.com/kolesa-team/pve-purestorage-plugin) ⭐ 44 | 🐛 11 | 🌐 Perl | 📅 2026-12-01 - Integration of Pure Storage arrays with Proxmox Virtual Environment (VE) using multipath iSCSI or Fibre Channel (FC).
 * [SharedLVM](https://github.com/delltech1/proxmox-sharedlvmthin) ⭐ 15 | 🐛 3 | 🌐 Python | 📅 2026-11-07 - Snapshot-capable shared FC/iSCSI SAN storage for Proxmox VE 9 clusters, with Thin Pools and Thick Generations over an existing shared LVM VG.
 * [Proxmox VE Plugin for HPE Nimble Storage (iSCSI)](https://github.com/brngates98/pve-nimble-plugin) ⭐ 10 | 🐛 0 | 🌐 Perl | 📅 2026-11-26 - Integration of HPE Nimble Storage arrays with Proxmox Virtual Environment (VE) over iSCSI. It uses the Nimble REST API to create and manage volumes and presents them as VM disks with optional multipath.
-* [Open-E JovianDSS Proxmox Plugin](https://github.com/open-e/JovianDSS-Proxmox) ⭐ 7 | 🐛 15 | 🌐 Perl | 📅 2026-11-25 - The Plugin integrates Proxmox VE with Open-E JovianDSS storage and allows administrators to manage storage-backed VM and container disks directly through standard Proxmox interfaces.
+* [Open-E JovianDSS Proxmox Plugin](https://github.com/open-e/JovianDSS-Proxmox) ⭐ 8 | 🐛 15 | 🌐 Perl | 📅 2026-12-02 - The Plugin integrates Proxmox VE with Open-E JovianDSS storage and allows administrators to manage storage-backed VM and container disks directly through standard Proxmox interfaces.
 * [pve-storage-cetrafs](https://github.com/cetrafs/cetrafs-proxmox) ⭐ 1 | 🐛 0 | 🌐 Perl | 📅 2026-11-24 - Proxmox VE storage plugin for cetrafs, the clustered shared-disk filesystem.
 * [Snapbridge](https://github.com/abdoufermat5/snapbridge) ⭐ 0 | 🐛 1 | 🌐 Rust | 📅 2026-04-16 - Rust CLI for managing Proxmox snapshots on NetApp ONTAP-backed storage.
 * [Dell PowerStore: Deploying Proxmox Virtual Environment](https://infohub.delltechnologies.com/en-us/t/dell-powerstore-deploying-proxmox-virtual-environment-white-paper/) - White paper on deploying and configuring Proxmox Virtual Environment on Dell PowerStore with shared storage.
@@ -308,7 +311,7 @@
 
 ## Tutorials, Blogs & Video
 
-* [intel-igpu-passthru](https://github.com/LongQT-sea/intel-igpu-passthru) ⭐ 577 | 🐛 1 | 🌐 Shell | 📅 2026-06-04 - Intel GVT-d – iGPU passthrough done right (Proxmox / QEMU / KVM)
+* [intel-igpu-passthru](https://github.com/LongQT-sea/intel-igpu-passthru) ⭐ 579 | 🐛 1 | 🌐 Shell | 📅 2026-06-04 - Intel GVT-d – iGPU passthrough done right (Proxmox / QEMU / KVM)
 * [proxmox-igpu-passthrough](https://github.com/ogabelopes/proxmox-igpu-passthrough) ⭐ 1 | 🐛 3 | 🌐 Shell | 📅 2026-11-18 - AMD Radeon 680M/780M iGPU passthrough to Windows 11 on Proxmox VE, with a read-only setup checker.
 * [Lawrence Systems](https://www.youtube.com/c/LawrenceSystems/search?query=proxmox) - Enterprise and security-focused Proxmox VE videos.
 * [NVIDIA vGPU on Proxmox VE](https://pve.proxmox.com/wiki/NVIDIA_vGPU_on_Proxmox_VE) - The article describes how to use NVIDIA vGPU software with the Proxmox Virtual Environment (Proxmox VE).
@@ -340,4 +343,4 @@ Contributing guidelines can be found [here](https://github.com/alexgoesgit/aweso
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
